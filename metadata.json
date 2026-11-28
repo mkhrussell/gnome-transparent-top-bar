@@ -1,0 +1,9 @@
+{
+  "uuid": "gnome-transparent-top-bar@mkhrussell",
+  "name": "Transparent Top Bar",
+  "description": "Make the GNOME Shell top bar (panel) transparent with minimal settings.",
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.gnome-transparent-top-bar",
+  "url": "https://github.com/mkhrussell/gnome-transparent-top-bar"
+}
